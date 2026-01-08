@@ -1,7 +1,7 @@
-import UserDashboard from "./UserDashboard";
+import AdminDashboard from "./AdminDashboard";
 
 function App() {
-  return <UserDashboard />;
+  return <AdminDashboard />;
 }
 
 export default App;
